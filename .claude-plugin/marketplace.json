@@ -5,5 +5,11 @@
     "name": "Niclas",
     "email": "sarfervah@gmail.com"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "source-first",
+      "source": "./plugins/source-first",
+      "description": "Svara alltid med källhänvisning vid faktafrågor om verktyg, produkter och ekosystem."
+    }
+  ]
 }
