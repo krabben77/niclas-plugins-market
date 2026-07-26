@@ -1,0 +1,9 @@
+{
+  "name": "niclas-plugins-market",
+  "description": "Niclas personliga plugin-marketplace för Claude Code",
+  "owner": {
+    "name": "Niclas",
+    "email": "sarfervah@gmail.com"
+  },
+  "plugins": []
+}
